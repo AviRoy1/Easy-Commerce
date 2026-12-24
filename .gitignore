@@ -1,0 +1,18 @@
+# Build files
+target/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Mac
+.DS_Store
+
+# Environment variables and secrets
+.env
+application-local.properties
+
+# Logs
+*.log
