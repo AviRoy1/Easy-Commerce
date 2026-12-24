@@ -5,6 +5,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.math.BigDecimal;
+import java.time.LocalDateTime;
 import java.util.List;
 import java.util.UUID;
 
@@ -13,7 +14,7 @@ import java.util.UUID;
 @NoArgsConstructor
 public class ProductDto {
     private UUID id;
-    private String title;
+    private String name;
     private BigDecimal price;
     private String shortDesc;
     private String longDesc;
@@ -22,4 +23,6 @@ public class ProductDto {
     List<String> images;
     List<CategoryDto> categories;
     List<ReviewDto> reviews;
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
 }
